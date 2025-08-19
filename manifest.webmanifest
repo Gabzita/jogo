@@ -1,0 +1,12 @@
+{
+  "name": "Tart Mask",
+  "short_name": "Tart Mask",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
